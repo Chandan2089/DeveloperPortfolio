@@ -1,0 +1,22 @@
+==========================================
+        SYSTEM INFORMATION REPORT
+==========================================
+Name: Chandan Kumar Gautam
+Roll Number: 2601420013
+Date: Thu Dec  3 11:21:10 UTC 2026
+------------------------------------------
+CPU INFORMATION
+CPU Model:                               12th Gen Intel(R) Core(TM) i5-1235U
+Number of Cores: 6
+------------------------------------------
+MEMORY INFORMATION
+Total Memory: 3.7Gi
+Used Memory: 1.2Gi
+------------------------------------------
+TOP 3 PROCESSES BY CPU USAGE
+    PID COMMAND         %CPU
+   1313 MainThread       4.6
+   1247 MainThread       1.4
+   1319 MainThread       1.2
+------------------------------------------
+Report generated successfully.
