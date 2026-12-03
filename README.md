@@ -35,3 +35,19 @@ Contains my technical resume, semester-wise learning roadmap, and personal portf
 ---
 
 *This repository is part of my individual academic capstone assignment and reflects my practical learning and development.*
+
+
+## 📸 Project Screenshots
+
+### Backup Automation
+![Backup Demo](Screenshots/backup_demo.png)
+
+### GitHub Profile
+![GitHub Profile](Screenshots/github_profile.png)
+
+### LinkedIn Profile
+![LinkedIn Profile](Screenshots/linkedin_profile.png)
+
+## 🌐 Live Portfolio
+
+[Visit My Portfolio](https://Chandan2089.github.io/DeveloperPortfolio/)
