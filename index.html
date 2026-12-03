@@ -1,0 +1,646 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Chandan Kumar Gautam | Portfolio</title>
+
+    <style>
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #171326;
+            color: #f8f5ff;
+            line-height: 1.7;
+        }
+
+        a {
+            text-decoration: none;
+        }
+
+        .container {
+            width: 85%;
+            max-width: 1150px;
+            margin: auto;
+        }
+
+        /* NAVBAR */
+
+        nav {
+            background-color: #211a35;
+            padding: 18px 0;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            border-bottom: 1px solid #49365f;
+        }
+
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 25px;
+            font-weight: bold;
+            color: #ffffff;
+        }
+
+        .logo span {
+            color: #ff8a65;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 30px;
+            list-style: none;
+        }
+
+        .nav-links a {
+            color: #ded5f2;
+            transition: 0.3s;
+        }
+
+        .nav-links a:hover {
+            color: #ff9b85;
+        }
+
+        /* HERO SECTION */
+
+        .hero {
+            min-height: 570px;
+            display: flex;
+            align-items: center;
+            position: relative;
+            overflow: hidden;
+            background: linear-gradient(
+                120deg,
+                #351c55,
+                #662d72,
+                #a83f69,
+                #e47762
+            );
+        }
+
+        .hero-content {
+            max-width: 700px;
+            position: relative;
+            z-index: 2;
+            padding: 90px 0;
+        }
+
+        .hero-tag {
+            color: #ffd6a5;
+            font-size: 15px;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+        }
+
+        .hero h1 {
+            font-size: 55px;
+            line-height: 1.2;
+            margin: 18px 0;
+            color: white;
+        }
+
+        .hero h1 span {
+            color: #ffd166;
+        }
+
+        .hero p {
+            color: #fff0ed;
+            max-width: 600px;
+            margin: 20px 0 30px;
+        }
+
+        .hero-buttons {
+            display: flex;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 12px 25px;
+            border-radius: 8px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .btn-primary {
+            background-color: #ffd166;
+            color: #352044;
+        }
+
+        .btn-primary:hover {
+            background-color: #ffe29a;
+            transform: translateY(-4px);
+        }
+
+        .btn-outline {
+            border: 2px solid white;
+            color: white;
+        }
+
+        .btn-outline:hover {
+            background-color: white;
+            color: #662d72;
+        }
+
+        .hero-circle {
+            position: absolute;
+            width: 380px;
+            height: 380px;
+            border-radius: 50%;
+            background: linear-gradient(
+                135deg,
+                #ffb86b,
+                #ff6b9a
+            );
+            opacity: 0.25;
+            right: 8%;
+            top: 15%;
+        }
+
+        /* COMMON SECTION STYLING */
+
+        section {
+            padding: 85px 0;
+        }
+
+        .section-title {
+            font-size: 32px;
+            color: #ffffff;
+            margin-bottom: 12px;
+        }
+
+        .section-line {
+            width: 65px;
+            height: 5px;
+            background: linear-gradient(
+                to right,
+                #ff8a65,
+                #d77cff,
+                #63d9c5
+            );
+            border-radius: 5px;
+            margin-bottom: 30px;
+        }
+
+        /* ABOUT */
+
+        .about-box {
+            background: linear-gradient(
+                120deg,
+                #29203f,
+                #332444
+            );
+            border: 1px solid #674b80;
+            border-left: 5px solid #ff8a65;
+            border-radius: 12px;
+            padding: 30px;
+            transition: 0.3s;
+        }
+
+        .about-box:hover {
+            transform: translateY(-5px);
+        }
+
+        .about-box p {
+            color: #e3d9f0;
+        }
+
+        /* SKILLS */
+
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 18px;
+        }
+
+        .skill-card {
+            background-color: #29203f;
+            border: 1px solid #514064;
+            padding: 25px 15px;
+            text-align: center;
+            border-radius: 12px;
+            transition: 0.3s;
+        }
+
+        .skill-card h3 {
+            font-size: 17px;
+        }
+
+        .skill-card:nth-child(4n+1) h3 {
+            color: #ff9b85;
+        }
+
+        .skill-card:nth-child(4n+2) h3 {
+            color: #d5a6ff;
+        }
+
+        .skill-card:nth-child(4n+3) h3 {
+            color: #65dec9;
+        }
+
+        .skill-card:nth-child(4n+4) h3 {
+            color: #ffd166;
+        }
+
+        .skill-card:hover {
+            transform: translateY(-7px);
+            border-color: #ff9b85;
+            box-shadow: 0 8px 25px rgba(255, 138, 101, 0.15);
+        }
+
+        /* PROJECTS */
+
+        .projects-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 25px;
+        }
+
+        .project-card {
+            background: linear-gradient(
+                145deg,
+                #30213f,
+                #44274f
+            );
+            border: 1px solid #75517f;
+            border-radius: 12px;
+            padding: 30px;
+            transition: 0.3s;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .project-card:hover {
+            transform: translateY(-7px);
+            border-color: #ff9b85;
+            box-shadow: 0 12px 30px rgba(215, 124, 255, 0.12);
+        }
+
+        .project-card h3 {
+            color: #ffd166;
+            font-size: 23px;
+            margin: 12px 0;
+        }
+
+        .project-card p {
+            color: #e3d9f0;
+            margin-bottom: 20px;
+        }
+
+        .project-tag {
+            display: inline-block;
+            background-color: #70416f;
+            color: #ffe0bd;
+            padding: 5px 13px;
+            border-radius: 20px;
+            font-size: 12px;
+        }
+
+        .project-link {
+            color: #65dec9;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .project-link:hover {
+            color: #ffd166;
+        }
+
+        /* CONTACT */
+
+        .contact-box {
+            background: linear-gradient(
+                120deg,
+                #69356f,
+                #a64470,
+                #d66b62
+            );
+            padding: 45px;
+            border-radius: 15px;
+            text-align: center;
+        }
+
+        .contact-box p {
+            color: #fff0ed;
+            margin: 15px 0 25px;
+        }
+
+        .contact-links {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .contact-links a {
+            color: white;
+            border: 2px solid #ffe0bd;
+            padding: 10px 25px;
+            border-radius: 8px;
+            transition: 0.3s;
+        }
+
+        .contact-links a:hover {
+            background-color: #ffd166;
+            border-color: #ffd166;
+            color: #352044;
+            transform: translateY(-3px);
+        }
+
+        /* FOOTER */
+
+        footer {
+            background-color: #211a35;
+            border-top: 1px solid #49365f;
+            text-align: center;
+            padding: 22px;
+            color: #c5b8d8;
+        }
+
+        /* RESPONSIVE DESIGN */
+
+        @media (max-width: 768px) {
+
+            .container {
+                width: 90%;
+            }
+
+            .navbar {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            .nav-links {
+                gap: 18px;
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+
+            .hero h1 {
+                font-size: 40px;
+            }
+
+            .skills-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .projects-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .hero-circle {
+                right: -150px;
+            }
+        }
+
+        @media (max-width: 480px) {
+
+            .hero h1 {
+                font-size: 32px;
+            }
+
+            .section-title {
+                font-size: 27px;
+            }
+
+            .skills-grid {
+                gap: 10px;
+            }
+
+            .skill-card {
+                padding: 17px 8px;
+            }
+
+            .contact-box {
+                padding: 25px 15px;
+            }
+
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+
+    <nav>
+        <div class="container navbar">
+
+            <div class="logo">ChandaN<span>.</span></div>
+
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+        </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+
+    <header class="hero">
+
+        <div class="hero-circle"></div>
+
+        <div class="container">
+
+            <div class="hero-content">
+
+                <p class="hero-tag">Hello, welcome to my portfolio</p>
+
+                <h1>
+                    I'm Chandan<br>
+                    <span>Kumar Gautam.</span>
+                </h1>
+
+                <p>
+                    B.Tech CSE (Data Science) Student at
+                    K.R. Mangalam University.
+                    Exploring Python, Machine Learning,
+                    Data Science and modern technologies.
+                </p>
+
+                <div class="hero-buttons">
+
+                    <a href="#projects" class="btn btn-primary">
+                        Explore Projects
+                    </a>
+
+                    <a href="#contact" class="btn btn-outline">
+                        Contact Me
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </header>
+
+    <!-- ABOUT SECTION -->
+
+    <section id="about">
+
+        <div class="container">
+
+            <h2 class="section-title">About Me</h2>
+
+            <div class="section-line"></div>
+
+            <div class="about-box">
+
+                <p>
+                    Hello! I'm Chandan Kumar Gautam, a Computer Science
+                    and Engineering student specialising in Data Science
+                    at K.R. Mangalam University. I enjoy learning
+                    programming, exploring data and understanding how
+                    technology can solve real-world problems.
+
+                    <br><br>
+
+                    I have been building my foundation in Python,
+                    HTML, CSS, MySQL, NumPy and Pandas. I am also
+                    exploring Machine Learning and improving my
+                    problem-solving skills through practical projects.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- SKILLS SECTION -->
+
+    <section id="skills">
+
+        <div class="container">
+
+            <h2 class="section-title">Technical Skills</h2>
+
+            <div class="section-line"></div>
+
+            <div class="skills-grid">
+
+                <div class="skill-card"><h3>Python</h3></div>
+                <div class="skill-card"><h3>HTML</h3></div>
+                <div class="skill-card"><h3>CSS</h3></div>
+                <div class="skill-card"><h3>MySQL</h3></div>
+                <div class="skill-card"><h3>NumPy</h3></div>
+                <div class="skill-card"><h3>Pandas</h3></div>
+                <div class="skill-card"><h3>Machine Learning</h3></div>
+                <div class="skill-card"><h3>Linux</h3></div>
+                <div class="skill-card"><h3>Bash</h3></div>
+                <div class="skill-card"><h3>Git & GitHub</h3></div>
+                <div class="skill-card"><h3>REST APIs</h3></div>
+                <div class="skill-card"><h3>VS Code</h3></div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- PROJECTS SECTION -->
+
+    <section id="projects">
+
+        <div class="container">
+
+            <h2 class="section-title">Featured Projects</h2>
+
+            <div class="section-line"></div>
+
+            <div class="projects-grid">
+
+                <div class="project-card">
+
+                    <span class="project-tag">Academic Capstone</span>
+
+                    <h3>DeveloperPortfolio</h3>
+
+                    <p>
+                        An individual capstone project demonstrating
+                        Linux commands, Bash scripting, automated
+                        backups, GitHub REST API interaction and
+                        personal portfolio development.
+                    </p>
+
+                    <a class="project-link"
+                       href="https://github.com/Chandan2089/DeveloperPortfolio"
+                       target="_blank">
+                        View on GitHub →
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- CONTACT SECTION -->
+
+    <section id="contact">
+
+        <div class="container">
+
+            <div class="contact-box">
+
+                <h2 class="section-title">Let's Connect!</h2>
+
+                <p>
+                    Interested in technology, learning and
+                    collaborating on new projects?
+                    Feel free to connect with me.
+                </p>
+
+                <div class="contact-links">
+
+                    <a href="https://github.com/Chandan2089"
+                       target="_blank">
+                        GitHub
+                    </a>
+
+                    <a href="https://www.linkedin.com/in/chandan-gautam-4aa332387/"
+                       target="_blank">
+                        LinkedIn
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <p>© 2026 Chandan Kumar Gautam | Built with HTML & CSS</p>
+
+    </footer>
+
+</body>
+</html>
